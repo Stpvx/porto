@@ -67,7 +67,7 @@ export default function Vault() {
           <div className="apparel-track">
             {[...APPAREL, ...APPAREL].map((a, i) => (
               <div className="ap-card" key={`ap-${i}`}>
-                <div className={`ap-frame${a.slug.startsWith("shopee") ? " cover" : ""}">
+                <div className={`ap-frame${a.slug.startsWith("shopee") ? " cover" : ""}`}>
                   <img src={designImg(a.slug)} alt={a.label} loading="lazy" draggable={false} />
                 </div>
                 <span className="ap-label">{a.label}</span>
@@ -84,7 +84,7 @@ export default function Vault() {
           <div className="apparel-track">
             {[...EXTRA_LOGOS, ...EXTRA_LOGOS].map((a, i) => (
               <div className="ap-card" key={`lg-${i}`}>
-                <div className={`ap-frame${a.ext === "jpg" ? " cover" : ""}">
+                <div className={`ap-frame${a.ext === "jpg" ? " cover" : ""}`}>
                   <img src={designImg(a.slug)} alt={a.label} loading="lazy" draggable={false} />
                 </div>
                 <span className="ap-label">{a.label}</span>

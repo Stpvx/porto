@@ -56,6 +56,7 @@ export default function Preloader({ onDone }: { onDone: () => void }) {
 
   const words = ["STEPHEN", "JONATHAN", "OGGOWARSITO"];
 
+
   return (
     <div
       className={`preloader${lifted ? " done" : ""}`}
